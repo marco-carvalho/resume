@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @page {
+  size: A4;
+  margin: 0.5in;
+
   @bottom-left {
     content: "Marco Carvalho's Resume";
     font-size: 10px;

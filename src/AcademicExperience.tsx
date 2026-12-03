@@ -15,7 +15,7 @@ const AcademicExperience = (experience: AcademicExperienceProps) => {
       <div className="font-semibold">
         {experience.degree} - {experience.course}
       </div>
-      <div className="d-block">
+      <div>
         {formatMonthYear(experience.from)} - {formatMonthYear(experience.to)}
       </div>
     </div>
