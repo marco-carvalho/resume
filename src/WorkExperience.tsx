@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { formatMonthYear } from "./formatMonthYear";
+import { formatDuration, inclusiveMonthSpan } from "./formatDuration";
 
 export interface StackGroup {
   name: string;
@@ -25,6 +26,13 @@ const WorkExperience = (experience: WorkExperienceProps) => {
         <div className="italic">
           {formatMonthYear(experience.from)} -{" "}
           {experience.to ? formatMonthYear(experience.to) : "Present"}
+          {" · "}
+          {formatDuration(
+            inclusiveMonthSpan(
+              experience.from,
+              experience.to ?? Temporal.Now.plainDateISO().toPlainYearMonth(),
+            ),
+          )}
         </div>
       </div>
       <div className="text-lg font-semibold">{experience.position}</div>
