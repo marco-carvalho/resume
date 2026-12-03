@@ -41,7 +41,7 @@ export default {
       company: "Nubank",
       position: "Software Engineer",
       from: yearMonth(2025, 1),
-      to: yearMonth(2026, 11),
+      to: yearMonth(2026, 12),
       stack: [
         "Clojure",
         "Datomic",
@@ -68,7 +68,7 @@ export default {
     {
       company: "Turim MFO",
       position: "Lead Software Engineer",
-      from: yearMonth(2019, 6),
+      from: yearMonth(2019, 7),
       to: yearMonth(2024, 12),
       stack: [
         ".NET",
@@ -117,7 +117,7 @@ export default {
     {
       company: "Stone Pagamentos",
       position: "Junior Software Engineer",
-      from: yearMonth(2018, 8),
+      from: yearMonth(2018, 7),
       to: yearMonth(2018, 12),
       stack: [
         { name: "C#", substacks: ["Web API", "WCF"] },
@@ -134,8 +134,8 @@ export default {
     {
       company: "Banco Modal",
       position: "Software Engineering Intern",
-      from: yearMonth(2017, 6),
-      to: yearMonth(2018, 7),
+      from: yearMonth(2017, 7),
+      to: yearMonth(2018, 6),
       stack: [
         { name: "C#", substacks: ["Web API", "WCF"] },
         "React",
