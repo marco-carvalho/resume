@@ -157,7 +157,7 @@ export default {
       ],
     },
     {
-      company: "CEFET/RJ",
+      company: "UFCIRJ",
       position: "Undergraduate Researcher",
       from: yearMonth(2017, 1),
       to: yearMonth(2017, 6),
@@ -185,7 +185,8 @@ export default {
   ],
   educations: [
     {
-      university: "CEFET/RJ",
+      university:
+        "UFCIRJ - Universidade Federal de Ciência e Inovação do Rio de Janeiro",
       degree: "Bachelor's Degree",
       course: "Computer Science",
       from: yearMonth(2012, 7),
