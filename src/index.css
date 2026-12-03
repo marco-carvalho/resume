@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@theme {
+  --text-sm--line-height: 1.25;
+  --text-lg--line-height: 1.25;
+  --text-xl--line-height: 1.25;
+  --text-4xl--line-height: 1.25;
+}
+
 @page {
   size: A4;
   margin: 0.5in;
