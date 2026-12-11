@@ -1,22 +1,15 @@
 import { formatMonthYear } from "./formatMonthYear";
+import type { Education } from "./types";
 
-export interface AcademicExperienceProps {
-  university: string;
-  degree: string;
-  course: string;
-  from: Temporal.PlainYearMonth;
-  to: Temporal.PlainYearMonth;
-}
-
-const AcademicExperience = (experience: AcademicExperienceProps) => {
+const AcademicExperience = (education: Education) => {
   return (
     <div>
-      <div className="font-bold">{experience.university}</div>
+      <div className="font-bold">{education.university}</div>
       <div className="font-semibold">
-        {experience.degree} - {experience.course}
+        {education.degree} - {education.course}
       </div>
       <div>
-        {formatMonthYear(experience.from)} - {formatMonthYear(experience.to)}
+        {formatMonthYear(education.from)} - {formatMonthYear(education.to)}
       </div>
     </div>
   );

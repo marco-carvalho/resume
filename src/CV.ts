@@ -1,24 +1,9 @@
-import type { AcademicExperienceProps } from "./AcademicExperience";
-import type { WorkExperienceProps } from "./WorkExperience";
+import type { CV } from "./types";
 
 const yearMonth = (year: number, month: number): Temporal.PlainYearMonth =>
   Temporal.PlainYearMonth.from({ year, month });
 
-type CV = {
-  name: string;
-  mail: string;
-  github: string;
-  linkedin: string;
-  location: string;
-  experiences: WorkExperienceProps[];
-  educations: AcademicExperienceProps[];
-  languages: {
-    name: string;
-    level: string;
-  }[];
-}
-
-export default {
+const cv: CV = {
   name: "Marco Lúcio de Carvalho Júnior",
   mail: "marcolucio27@gmail.com",
   github: "marco-carvalho",
@@ -198,4 +183,6 @@ export default {
     { name: "English", level: "advanced" },
     { name: "Spanish", level: "basic" },
   ],
-} as CV;
+};
+
+export default cv;

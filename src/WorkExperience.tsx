@@ -1,24 +1,11 @@
-import { Fragment } from "react";
+import Bullet from "./Bullet";
+import StackList from "./StackList";
+import { formatDuration } from "./formatDuration";
 import { formatMonthYear } from "./formatMonthYear";
-import { formatDuration, inclusiveMonthSpan } from "./formatDuration";
+import { inclusiveMonthSpan } from "./inclusiveMonthSpan";
+import type { Experience } from "./types";
 
-export interface StackGroup {
-  name: string;
-  substacks: string[];
-}
-
-export type StackItem = string | StackGroup;
-
-export interface WorkExperienceProps {
-  position: string;
-  company: string;
-  from: Temporal.PlainYearMonth;
-  to?: Temporal.PlainYearMonth | null;
-  stack: StackItem[];
-  bullets: string[];
-}
-
-const WorkExperience = (experience: WorkExperienceProps) => {
+const WorkExperience = (experience: Experience) => {
   return (
     <div className="break-inside-avoid">
       <div className="flex justify-between items-baseline">
@@ -36,34 +23,10 @@ const WorkExperience = (experience: WorkExperienceProps) => {
         </div>
       </div>
       <div className="text-lg font-semibold">{experience.position}</div>
-      <div className="text-sm italic text-gray-600">
-        {experience.stack.map((item, i) => (
-          <Fragment key={i}>
-            {i > 0 && ", "}
-            {typeof item === "string" ? (
-              item
-            ) : (
-              <>
-                {item.name} ({item.substacks.join(", ")})
-              </>
-            )}
-          </Fragment>
-        ))}
-      </div>
+      <StackList stack={experience.stack} />
       <ul className="list-disc list-outside ml-5 break-keep">
         {experience.bullets.map((bullet, i) => (
-          <li key={i}>
-            {bullet.split(" ").map((word, j, words) => (
-              <Fragment key={j}>
-                {word.includes("-") ? (
-                  <span className="whitespace-nowrap">{word}</span>
-                ) : (
-                  word
-                )}
-                {j < words.length - 1 && " "}
-              </Fragment>
-            ))}
-          </li>
+          <Bullet key={i} text={bullet} />
         ))}
       </ul>
     </div>
