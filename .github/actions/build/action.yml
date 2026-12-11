@@ -1,0 +1,16 @@
+name: Build
+description: Install dependencies, lint and build the site
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version: lts/*
+        cache: npm
+    - run: npm ci
+      shell: bash
+    - run: npm run lint
+      shell: bash
+    - run: npm run build
+      shell: bash
