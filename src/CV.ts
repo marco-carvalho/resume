@@ -16,9 +16,11 @@ const cv: CV = {
       from: yearMonth(2026, 12),
       to: null,
       stack: [
-        { name: "Ruby", substacks: ["Rails", "Sidekiq"] },
+        "Ruby on Rails",
         "MySQL",
         "Redis",
+        "Kafka",
+        "Elasticsearch",
         "TypeScript",
         "React",
         "AWS",
